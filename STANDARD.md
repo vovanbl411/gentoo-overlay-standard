@@ -1,6 +1,7 @@
 # Gentoo Overlay Standard v0.4
 
-**Проект для утверждения владельцем.** Действующая редакция — [v0.3][v03]; предыдущая — [v0.2][v02].
+**Действующая редакция, утверждённая владельцем** по результатам ревью
+[коммита e91d542][reviewed-v04]. Предыдущая редакция — [v0.3][v03].
 
 Стандарт применяется к активным Gentoo-оверлеям `vovanbl411`. Каждый оверлей
 сам определяет политику упаковки, хранит свои проверки и обновляется независимо.
@@ -229,3 +230,4 @@ ebuild, Manifest, других файлов пакета и состояния �
 [draft-v02]: https://github.com/vovanbl411/gentoo-overlay-standard/blob/b90ec059d72fd5d55e9b0f1e47ba11acac7089b0/STANDARD.md
 
 [v03]: https://github.com/vovanbl411/gentoo-overlay-standard/blob/ae8680a9a0c5a32a6e50a46ea6324d96c3993e98/STANDARD.md
+[reviewed-v04]: https://github.com/vovanbl411/gentoo-overlay-standard/commit/e91d542b7b52bfb1080395d1b97e702d0f744c77
