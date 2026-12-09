@@ -1,23 +1,11 @@
-# Работа с Gentoo Overlay Standard
+# Maintaining the standard
 
-- Сверяйте статус редакций по [README](README.md). Политику упаковки и принятое
-  состояние определяет сам оверлей. [Аудиты](audits/) подтверждают наблюдения
-  по указанным в них ревизиям и датам.
-- Работайте в этом репозитории. Исходники оверлеев читайте по точному SHA.
-  Не изменяйте оверлеи, настройки GitHub и конфигурацию хоста, не внедряйте
-  шаблоны, не запускайте workflows и не собирайте пакеты. Для экспериментов
-  используйте временные копии или одноразовые контейнеры. Архивные оверлеи
-  исключены из внедрения. Не запрашивайте и не извлекайте значения секретов.
-- При проверке настроек и запусков указывайте источники и даты наблюдений.
-  Различайте возможности кода, фактические результаты, пропуски и сведения из
-  документации. Указывайте версию пакета, окружение и сценарий, если они влияют
-  на вывод. Недоступные данные отмечайте как неизвестные.
-- Перед правками зафиксируйте ветку, SHA и состояние рабочей копии. Перед
-  сдачей проверьте diff от исходной ревизии. Изменения стандарта сверьте
-  с принятой редакцией, а связанные материалы с той редакцией, для которой
-  их готовили. Проверьте ссылки, якоря, состав изменений и `git diff --check`.
-  Новые неотслеживаемые файлы проверяйте через
-  `git diff --no-index --check /dev/null <файл>`.
-- Сохраняйте ссылки на принятые ревизии и исторические доказательства.
-  Оставляйте изменения без коммита для ревью. Редакцию стандарта и её
-  внедрение в каждом оверлее утверждает владелец.
+- Work only in this repository. Preserve unrelated changes and keep edits minimal.
+- Compare automation requirements with the exact reference revision named in
+  README.md. Preserve publication security and the owner's control over acceptance.
+- The owner approves the standard and its adoption in each overlay. Do not edit
+  overlays, GitHub settings, or host configuration, or run overlay workflows or
+  builds as part of this work.
+- Before editing, record the branch, HEAD, and working-tree status. Check the
+  final diff against the starting revision, links, and `git diff --check`.
+  Leave changes uncommitted for review.
